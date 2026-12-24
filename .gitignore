@@ -1,0 +1,4 @@
+# Written by the engine per machine, and it lists the MCP tools connected
+# when the mod last reloaded. Never commit it.
+.claude-plugin/types/
+tsconfig.json

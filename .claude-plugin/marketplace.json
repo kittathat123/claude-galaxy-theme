@@ -1,0 +1,6 @@
+{
+  "name": "galaxy-theme-local",
+  "description": "A local marketplace holding the Galaxy deep-field theme for Claude Code.",
+  "owner": { "name": "galaxy-theme-local" },
+  "plugins": [{ "name": "galaxy-theme", "source": "./" }]
+}
