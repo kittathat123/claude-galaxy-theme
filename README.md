@@ -105,3 +105,11 @@ claude plugin test .
 
 Tests do not paint and play no sound, so look at it in the app with a long code
 block and at a larger text size.
+
+## Licence
+
+MIT. See `LICENSE`.
+
+`hooks/make-colors.js` and `hooks/make-colors.d.ts` are copied unmodified from
+the `plugin-authoring` skill that ships with Claude Code, and belong to
+Anthropic.
